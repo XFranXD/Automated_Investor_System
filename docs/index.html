@@ -41,7 +41,7 @@
         <div class="grid-layout">
             <div class="card">
                 <div class="card-title" style="display:flex; justify-content:space-between; align-items:center;">
-                    <span>December 2026 P&amp;L Calendar</span>
+                    <span>January 2027 P&amp;L Calendar</span>
                     <button onclick="filterDate('')" style="background:rgba(255,255,255,0.05); color:var(--text-primary); border:1px solid var(--border-color); padding:4px 8px; border-radius:4px; cursor:pointer; font-size:12px;">Show All</button>
                 </div>
                 <div class="calendar-desktop">
@@ -51,143 +51,133 @@
                     <div class="calendar-header">Thu</div>
                     <div class="calendar-header">Fri</div>
                     <div class="calendar-header week-total-header">Week Total</div>
-                    <div class="calendar-day empty"></div>
-            <div class="calendar-day" onclick="filterDate('2026-12-01')">
+                    <div class="calendar-day empty"></div><div class="calendar-day empty"></div><div class="calendar-day empty"></div><div class="calendar-day empty"></div>
+            <div class="calendar-day" onclick="filterDate('2027-01-01')">
                 <div class="calendar-day-num">1</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-02')">
-                <div class="calendar-day-num">2</div>
+        <div class="calendar-week-total" onclick='filterWeek(["2027-01-01"])'>
+            <div class="calendar-week-total-label">Week</div>
+            <div class="calendar-week-total-val ">—</div>
+        </div>
+        
+            <div class="calendar-day" onclick="filterDate('2027-01-04')">
+                <div class="calendar-day-num">4</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-03')">
-                <div class="calendar-day-num">3</div>
-                <div class="calendar-day-pnl val-rose">-0.28%</div>
+            <div class="calendar-day" onclick="filterDate('2027-01-05')">
+                <div class="calendar-day-num">5</div>
+                <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-04')">
-                <div class="calendar-day-num">4</div>
-                <div class="calendar-day-pnl val-rose">-0.23%</div>
+            <div class="calendar-day" onclick="filterDate('2027-01-06')">
+                <div class="calendar-day-num">6</div>
+                <div class="calendar-day-pnl "></div>
             </div>
             
-        <div class="calendar-week-total" onclick='filterWeek(["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"])'>
-            <div class="calendar-week-total-label">Week</div>
-            <div class="calendar-week-total-val val-rose">-0.52%</div>
-        </div>
-        
-            <div class="calendar-day" onclick="filterDate('2026-12-07')">
+            <div class="calendar-day" onclick="filterDate('2027-01-07')">
                 <div class="calendar-day-num">7</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-08')">
+            <div class="calendar-day" onclick="filterDate('2027-01-08')">
                 <div class="calendar-day-num">8</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-09')">
-                <div class="calendar-day-num">9</div>
-                <div class="calendar-day-pnl "></div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-10')">
-                <div class="calendar-day-num">10</div>
-                <div class="calendar-day-pnl val-green">+0.53%</div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-11')">
+        <div class="calendar-week-total" onclick='filterWeek(["2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08"])'>
+            <div class="calendar-week-total-label">Week</div>
+            <div class="calendar-week-total-val ">—</div>
+        </div>
+        
+            <div class="calendar-day" onclick="filterDate('2027-01-11')">
                 <div class="calendar-day-num">11</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-        <div class="calendar-week-total" onclick='filterWeek(["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"])'>
-            <div class="calendar-week-total-label">Week</div>
-            <div class="calendar-week-total-val val-green">+0.53%</div>
-        </div>
-        
-            <div class="calendar-day" onclick="filterDate('2026-12-14')">
+            <div class="calendar-day" onclick="filterDate('2027-01-12')">
+                <div class="calendar-day-num">12</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-13')">
+                <div class="calendar-day-num">13</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-14')">
                 <div class="calendar-day-num">14</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-15')">
+            <div class="calendar-day" onclick="filterDate('2027-01-15')">
                 <div class="calendar-day-num">15</div>
-                <div class="calendar-day-pnl val-green">+0.63%</div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-16')">
-                <div class="calendar-day-num">16</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-17')">
-                <div class="calendar-day-num">17</div>
-                <div class="calendar-day-pnl "></div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-18')">
+        <div class="calendar-week-total" onclick='filterWeek(["2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15"])'>
+            <div class="calendar-week-total-label">Week</div>
+            <div class="calendar-week-total-val ">—</div>
+        </div>
+        
+            <div class="calendar-day" onclick="filterDate('2027-01-18')">
                 <div class="calendar-day-num">18</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-        <div class="calendar-week-total" onclick='filterWeek(["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"])'>
-            <div class="calendar-week-total-label">Week</div>
-            <div class="calendar-week-total-val val-green">+0.63%</div>
-        </div>
-        
-            <div class="calendar-day" onclick="filterDate('2026-12-21')">
+            <div class="calendar-day" onclick="filterDate('2027-01-19')">
+                <div class="calendar-day-num">19</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-20')">
+                <div class="calendar-day-num">20</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-21')">
                 <div class="calendar-day-num">21</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-22')">
+            <div class="calendar-day" onclick="filterDate('2027-01-22')">
                 <div class="calendar-day-num">22</div>
-                <div class="calendar-day-pnl val-rose">-0.95%</div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-23')">
-                <div class="calendar-day-num">23</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-24')">
-                <div class="calendar-day-num">24</div>
-                <div class="calendar-day-pnl "></div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-25')">
+        <div class="calendar-week-total" onclick='filterWeek(["2027-01-18", "2027-01-19", "2027-01-20", "2027-01-21", "2027-01-22"])'>
+            <div class="calendar-week-total-label">Week</div>
+            <div class="calendar-week-total-val ">—</div>
+        </div>
+        
+            <div class="calendar-day" onclick="filterDate('2027-01-25')">
                 <div class="calendar-day-num">25</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-        <div class="calendar-week-total" onclick='filterWeek(["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"])'>
-            <div class="calendar-week-total-label">Week</div>
-            <div class="calendar-week-total-val val-rose">-0.95%</div>
-        </div>
-        
-            <div class="calendar-day" onclick="filterDate('2026-12-28')">
+            <div class="calendar-day" onclick="filterDate('2027-01-26')">
+                <div class="calendar-day-num">26</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-27')">
+                <div class="calendar-day-num">27</div>
+                <div class="calendar-day-pnl "></div>
+            </div>
+            
+            <div class="calendar-day" onclick="filterDate('2027-01-28')">
                 <div class="calendar-day-num">28</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-29')">
+            <div class="calendar-day" onclick="filterDate('2027-01-29')">
                 <div class="calendar-day-num">29</div>
                 <div class="calendar-day-pnl "></div>
             </div>
             
-            <div class="calendar-day" onclick="filterDate('2026-12-30')">
-                <div class="calendar-day-num">30</div>
-                <div class="calendar-day-pnl "></div>
-            </div>
-            
-            <div class="calendar-day" onclick="filterDate('2026-12-31')">
-                <div class="calendar-day-num">31</div>
-                <div class="calendar-day-pnl "></div>
-            </div>
-            <div class="calendar-day empty"></div>
-        <div class="calendar-week-total" onclick='filterWeek(["2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"])'>
+        <div class="calendar-week-total" onclick='filterWeek(["2027-01-25", "2027-01-26", "2027-01-27", "2027-01-28", "2027-01-29"])'>
             <div class="calendar-week-total-label">Week</div>
             <div class="calendar-week-total-val ">—</div>
         </div>
@@ -195,142 +185,132 @@
                 </div>
                 <div class="calendar-mobile">
                     
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-01')">
-                <div class="calendar-mobile-row-date">Tue 1</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-01')">
+                <div class="calendar-mobile-row-date">Fri 1</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-02')">
-                <div class="calendar-mobile-row-date">Wed 2</div>
-                <div class="calendar-mobile-row-pnl ">—</div>
-            </div>
-            
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-03')">
-                <div class="calendar-mobile-row-date">Thu 3</div>
-                <div class="calendar-mobile-row-pnl val-rose">-0.28%</div>
-            </div>
-            
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-04')">
-                <div class="calendar-mobile-row-date">Fri 4</div>
-                <div class="calendar-mobile-row-pnl val-rose">-0.23%</div>
-            </div>
-            
-        <div class="calendar-mobile-week-total" onclick='filterWeek(["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"])'>
+        <div class="calendar-mobile-week-total" onclick='filterWeek(["2027-01-01"])'>
             <span>Week Total</span>
-            <span class="val-rose">-0.52%</span>
+            <span class="">—</span>
         </div>
         
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-07')">
-                <div class="calendar-mobile-row-date">Mon 7</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-04')">
+                <div class="calendar-mobile-row-date">Mon 4</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-08')">
-                <div class="calendar-mobile-row-date">Tue 8</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-05')">
+                <div class="calendar-mobile-row-date">Tue 5</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-09')">
-                <div class="calendar-mobile-row-date">Wed 9</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-06')">
+                <div class="calendar-mobile-row-date">Wed 6</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-10')">
-                <div class="calendar-mobile-row-date">Thu 10</div>
-                <div class="calendar-mobile-row-pnl val-green">+0.53%</div>
-            </div>
-            
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-11')">
-                <div class="calendar-mobile-row-date">Fri 11</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-07')">
+                <div class="calendar-mobile-row-date">Thu 7</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-        <div class="calendar-mobile-week-total" onclick='filterWeek(["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"])'>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-08')">
+                <div class="calendar-mobile-row-date">Fri 8</div>
+                <div class="calendar-mobile-row-pnl ">—</div>
+            </div>
+            
+        <div class="calendar-mobile-week-total" onclick='filterWeek(["2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08"])'>
             <span>Week Total</span>
-            <span class="val-green">+0.53%</span>
+            <span class="">—</span>
         </div>
         
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-14')">
-                <div class="calendar-mobile-row-date">Mon 14</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-11')">
+                <div class="calendar-mobile-row-date">Mon 11</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-15')">
-                <div class="calendar-mobile-row-date">Tue 15</div>
-                <div class="calendar-mobile-row-pnl val-green">+0.63%</div>
-            </div>
-            
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-16')">
-                <div class="calendar-mobile-row-date">Wed 16</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-12')">
+                <div class="calendar-mobile-row-date">Tue 12</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-17')">
-                <div class="calendar-mobile-row-date">Thu 17</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-13')">
+                <div class="calendar-mobile-row-date">Wed 13</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-18')">
-                <div class="calendar-mobile-row-date">Fri 18</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-14')">
+                <div class="calendar-mobile-row-date">Thu 14</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-        <div class="calendar-mobile-week-total" onclick='filterWeek(["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"])'>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-15')">
+                <div class="calendar-mobile-row-date">Fri 15</div>
+                <div class="calendar-mobile-row-pnl ">—</div>
+            </div>
+            
+        <div class="calendar-mobile-week-total" onclick='filterWeek(["2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-15"])'>
             <span>Week Total</span>
-            <span class="val-green">+0.63%</span>
+            <span class="">—</span>
         </div>
         
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-21')">
-                <div class="calendar-mobile-row-date">Mon 21</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-18')">
+                <div class="calendar-mobile-row-date">Mon 18</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-22')">
-                <div class="calendar-mobile-row-date">Tue 22</div>
-                <div class="calendar-mobile-row-pnl val-rose">-0.95%</div>
-            </div>
-            
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-23')">
-                <div class="calendar-mobile-row-date">Wed 23</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-19')">
+                <div class="calendar-mobile-row-date">Tue 19</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-24')">
-                <div class="calendar-mobile-row-date">Thu 24</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-20')">
+                <div class="calendar-mobile-row-date">Wed 20</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-25')">
-                <div class="calendar-mobile-row-date">Fri 25</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-21')">
+                <div class="calendar-mobile-row-date">Thu 21</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-        <div class="calendar-mobile-week-total" onclick='filterWeek(["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"])'>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-22')">
+                <div class="calendar-mobile-row-date">Fri 22</div>
+                <div class="calendar-mobile-row-pnl ">—</div>
+            </div>
+            
+        <div class="calendar-mobile-week-total" onclick='filterWeek(["2027-01-18", "2027-01-19", "2027-01-20", "2027-01-21", "2027-01-22"])'>
             <span>Week Total</span>
-            <span class="val-rose">-0.95%</span>
+            <span class="">—</span>
         </div>
         
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-28')">
-                <div class="calendar-mobile-row-date">Mon 28</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-25')">
+                <div class="calendar-mobile-row-date">Mon 25</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-29')">
-                <div class="calendar-mobile-row-date">Tue 29</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-26')">
+                <div class="calendar-mobile-row-date">Tue 26</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-30')">
-                <div class="calendar-mobile-row-date">Wed 30</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-27')">
+                <div class="calendar-mobile-row-date">Wed 27</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-            <div class="calendar-mobile-row" onclick="filterDate('2026-12-31')">
-                <div class="calendar-mobile-row-date">Thu 31</div>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-28')">
+                <div class="calendar-mobile-row-date">Thu 28</div>
                 <div class="calendar-mobile-row-pnl ">—</div>
             </div>
             
-        <div class="calendar-mobile-week-total" onclick='filterWeek(["2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"])'>
+            <div class="calendar-mobile-row" onclick="filterDate('2027-01-29')">
+                <div class="calendar-mobile-row-date">Fri 29</div>
+                <div class="calendar-mobile-row-pnl ">—</div>
+            </div>
+            
+        <div class="calendar-mobile-week-total" onclick='filterWeek(["2027-01-25", "2027-01-26", "2027-01-27", "2027-01-28", "2027-01-29"])'>
             <span>Week Total</span>
             <span class="">—</span>
         </div>
